@@ -1,0 +1,8 @@
+pandas>=2.1
+numpy>=1.26
+scikit-learn>=1.4
+openpyxl>=3.1
+
+# Optional (enables transformer embeddings; fallback exists if unavailable)
+sentence-transformers>=2.7; python_version < "3.13"
+faiss-cpu>=1.8; platform_system != "Windows"
